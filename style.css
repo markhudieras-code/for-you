@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ffd6e8, #ffc0cb);
+  text-align: center;
+  overflow: hidden;
+}
+
+.container {
+  margin-top: 50px;
+}
+
+h1 {
+  color: #d63384;
+}
+
+#sticker {
+  width: 150px;
+  margin: 20px;
+  position: relative;
+  cursor: grab;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 20px;
+  font-size: 18px;
+  cursor: pointer;
+  margin: 10px;
+  transition: 0.3s;
+}
+
+#yesBtn {
+  background: #ff4d88;
+  color: white;
+}
+
+#noBtn {
+  background: #999;
+  color: white;
+}
+
+#message {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #cc3366;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* final screen */
+#finalScreen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #fff0f5;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}   
